@@ -1,0 +1,5 @@
+{
+  "name": "EcoVoice - Environment AI Narrator",
+  "description": "An interactive application that narrates environmental articles in Thai and English using Gemini AI's advanced Text-to-Speech capabilities.",
+  "requestFramePermissions": []
+}
